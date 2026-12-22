@@ -2639,10 +2639,6 @@ int W_VerifyNMUSlumps(const char *filename, FILE *handle, boolean exit_on_error)
 		{"MENUPLTR", 8}, // Menu item background
 		{"MENUSHRT", 8}, // Menu short item background
 		{"MENUHINT", 8}, // Menu option description background
-		{"MOTD", 4}, // Server MOTD graphics
-		{"KTS", 3}, // Title screen graphics
-		{"MTS", 3}, // Small title screen title
-		{"GON_", 4}, // Eggman and Tails Goner sprites
 		{"TUTDIAG", 7}, // Dialogue graphics
 		{"UN_", 3}, // Challenge board graphics
 		{"BGUNL", 5}, // Challenge board background
