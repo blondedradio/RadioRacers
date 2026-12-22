@@ -2655,6 +2655,9 @@ int W_VerifyNMUSlumps(const char *filename, FILE *handle, boolean exit_on_error)
 		{"MODINFO", 7}, // Addon metadata
 		{"MODICON", 7}, // Addon icon
 
+		{"RR", 2}, // RadioRacers hitfeed
+		{"EMENU", 5}, // RadioRacers "end" input prompt
+
 #ifdef HWRENDER
 		{"SHADERS", 7},
 		{"SH_", 3},
