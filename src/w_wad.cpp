@@ -2491,13 +2491,14 @@ int W_VerifyNMUSlumps(const char *filename, FILE *handle, boolean exit_on_error)
 		{"STNONEX", 7}, // "X" graphic
 		{"ULTIMATE", 8}, // Ultimate no-save
 
-		{"CRFNT", 5}, // Sonic 1 font changes
+		{"CRFNT", 5}, // Credits font changes
 		{"NTFNT", 5}, // Character Select font changes
 		{"NTFNO", 5}, // Character Select font (outline)
 		{"LTFNT", 5}, // Level title font changes
 		{"TTL", 3}, // Act number changes
 		{"STCFN", 5}, // Console font changes
 		{"TNYFN", 5}, // Tiny console font changes
+		{"TMFN", 4}, // Timer fonts
 
 		{"STLIVE", 6}, // Life graphics, background and the "X" that shows under skin's HUDNAME
 		{"CROSHAI", 7}, // First person crosshairs
@@ -2507,13 +2508,155 @@ int W_VerifyNMUSlumps(const char *filename, FILE *handle, boolean exit_on_error)
 		{"M_", 2}, // As does menu stuff
 		{"MKFNT", 5}, // Kart font changes
 		{"K_", 2}, // Kart graphic changes
+		{"GAMEM", 5},// Main menu font
+		{"MDFN", 4}, // Medium font
+		{"MNUFN", 5}, // Minor menu font
+
+		{"FILEF", 5}, // CSS FILE
+		{"FILE0", 5}, // FILE045 and FILE063
+		{"GENEFN", 6}, // Tutorial "communications in progress" font
+		{"TLWFN", 5}, // Level select lower
+		{"THIFN", 5}, // Level select upper
+
+		{"PRFN", 4}, // Profile tiny details
+		{"OPPRF", 5}, // Small numbers
+		{"PINGF", 5}, // Tiny numbers
+		{"GM_", 3}, // Main menu arrows?
+		{"ROLNUM", 6}, // Roulette rolling numbers
+		{"RO4NUM", 6}, // Roulette rolling numbers 4P
+		{"GTOL", 4}, // Titlecard background
+		{"GTFN", 4}, // Titlecard foreground
+		{"4GTOL", 5}, // Titlecard background 4P
+		{"4GTFN", 5}, // Titlecard foreground 4P
+		{"OPPRNK", 6}, // Opponent rank number
+		{"FRAMER", 6}, // Framerate units
+		{"FRAMESL", 7}, // Framerate slash
+		{"PINGN", 5}, // Ping numbers
+		{"RDEBTMIN", 8}, // Ring debt minus
+		{"SRDEBTMN", 8}, // Ring debt minus 4P
+
+		{"A11Y", 4}, // Accessibility HUD indicators
+		{"ISPY", 4}, // 4 player item spy icons
+		{"FLKMAP", 6}, // Super Flicky minimap icons
+		{"HUDFLK", 6}, // Flicky HUD tracking
+		{"H4PFLK", 6}, // 4 player flicky HUD tracking
+		{"HCAPAR", 6}, // HUD tracking arrows
+		{"HUDCAP", 6}, // HUD tracking
+		{"HUDC4P", 6}, // 4P HUD tracking
+		{"SPCNB", 5}, // Spray can tracking close
+		{"SPCNS", 5}, // Spray can tracking far
+		{"MINI", 4}, // Various minimap icons
+		{"SPBMMAP", 7}, // SPB minimap icon
+		{"UFOMAP", 6}, // UFO Catcher minimap icon
+		{"EMEMAP", 6}, // Emerald minimap icon
+		{"SUPMAP", 6}, // Super emerald minimap icon
+		{"HUHMAP", 6}, // Mystery character minimap icon
+		{"MMAP", 4}, // Minimap wanted reticule/aiming dot
+		{"TRKTXT",6}, // Trick panel text
+		{"PR2", 3}, // Input display 1P digital
+		{"PR3", 3}, // Input display 4P digital
+		{"PR4", 3}, // Input display 1P analog
+		{"PR5", 3}, // Input display 4P analog
+		{"FSMFG", 5}, // Flame shield meter foreground
+		{"FSMBG", 5}, // Flame shield meter background
+		{"FSMFS", 5}, // Flame shield meter foreground 4P
+		{"FSMBS", 5}, // Flame shield meter background 4P
+		{"TT_", 3}, // Title card act numbers/round icons
+		{"TC", 2}, // Title card graphics
+		{"PING", 4}, // Ping graphics
+		{"MPING", 5}, // Wi-fi bars
+		{"KRNK", 4}, // Position numbers
+		{"SPBR", 4}, // SPB harass
+		{"B_", 2}, // Amps animation 1P
+		{"BS", 2}, // Amps animation 4P
+		{"RNGBACK", 7}, // Ring counter back
+		{"SMRNGBG", 7}, // Ring counter back 4P (?)
+		{"R_", 2}, // General intermission stuff
+		{"BNS1P_", 6}, // Bonuses 1P
+		{"BNS4P_", 6}, // Bonuses 4P
+		{"EGGSTKR", 7}, // Bonuses eggman bullet point
+		{"RANKRING", 8}, // GP Ring rank
+		{"RANKCONT", 8}, // GP Continue rank
+		{"RANKLAPS", 8}, // GP Laps rank
+		{"RNKBLK", 6}, // Sonic Adventure rank cards
+		{"VT_", 3}, // Vote screen graphics
+		{"VS_", 3}, // Small vote screen graphics
+		{"VSSPTR", 6}, // Vote screen cursors
+		{"MENUI", 5}, // Game mode art
+		{"MENUBG", 6}, // Various menu background elements
+		{"MENUCUT", 7}, // Menu diagonal cut
+		{"WEIRDRES", 8}, // Non-standard resolution border
+		{"OPT_", 4}, // Options menu art
+		{"MENUPLR", 7}, // Menu player list
+		{"CSELH", 5}, // Character select hand
+		{"CHHOV", 5}, // Character select ring
+		{"CHPIK", 5}, // Character select ring voltage anim
+		{"CHCNFRM", 7}, // Character select pow
+		{"CHARSEL", 7}, // Duel player letters
+		{"CHARCPU", 7}, // Duel CPU
+		{"CHAREGGA", 8}, // Duel online
+		{"FILEBACK", 8}, // Charsel nameplate background
+		{"ICONBACK", 8}, // Charsel hatched background
+		{"ICONDARK", 8}, // Charsel solid background
+		{"PREVBACK", 8}, // Charsel card background
+		{"STATGRPH", 8}, // Charsel stat grid
+		{"DUEL", 4}, // Various duel mode graphics
+		{"TEAM", 4}, // Various teams graphics
+		{"4PSTART", 7}, // Charsel "press start" text
+		{"COLORSP", 7}, // Color wheel blobs
+		{"ALTSDOT", 7}, // Charsel alt skin dot
+		{"4PREADY", 7}, // Charsel player ready
+		{"LVLSEL", 6}, // Level select card
+		{"BESTTIME", 8}, // Time attack info box
+		{"CUPCURS", 7}, // Cup select cursor
+		{"CUPBOX", 6}, // Monitor icon border
+		{"CUPBKUP", 7}, // Cup backup indicator
+		{"CUPARROW", 8}, // Cup page arrow
+		{"CUPNOEM", 7}, // Cup emerald silhouette
+		{"RH", 2}, // Egg TV graphics
+		{"P1CURSOR", 8}, // Player 1 hand cursor
+		{"P2CURSOR", 8}, // Player 2 hand cursor
+		{"P3CURSOR", 8}, // Player 3 hand cursor
+		{"P4CURSOR", 8}, // Player 4 hand cursor
+		{"ENCRTOGG", 8}, // Match race encore toggle
+		{"OFF_TOGG", 8}, // Match race off toggle
+		{"RBOXTOGG", 8}, // Match race ringbox toggle
+		{"ITEMTOGG", 8}, // Match race itembox toggle
+		{"EGGA", 4}, // Slightly unused Egga Network graphics
+		{"BG_", 3}, // Server browser backgrounds
+		{"MP_", 3}, // Server browser graphics
+		{"MPSPLIT", 7}, // Server browser vertical bar
+		{"PR_", 3}, // Profile menu graphics
+		{"GOTIT", 5}, // Stats menu medal
+		{"GOTCAN", 6}, // Stats menu spray can
+		{"GOTMEL", 6}, // Stats menu shrine
+		{"NEEDIT", 6}, // Stats menu medal silhouette
+		{"STER_", 5}, // Stereo graphics
+
+		{"VOX", 3}, // Stereo graphics
+
+		{"DIFFSEL", 7}, // Menu option arrow
+		{"MENUPLTR", 8}, // Menu item background
+		{"MENUSHRT", 8}, // Menu short item background
+		{"MENUHINT", 8}, // Menu option description background
+		{"TUTDIAG", 7}, // Dialogue graphics
+		{"UN_", 3}, // Challenge board graphics
+		{"BGUNL", 5}, // Challenge board background
+
 		{"MUSICDEF", 8}, // Kart song definitions
 		{"RVFXANIM", 8}, // Photosensitivity texture animation changes
 
 		{"TLG_", 4}, // Generic button legends
+		{"TLB_", 4}, // Button tooltips
+		{"TLSB", 4}, //
+		{"TLBW", 4}, //
+		{"TLBX", 4}, //
 
 		{"MODINFO", 7}, // Addon metadata
 		{"MODICON", 7}, // Addon icon
+
+		{"RR", 2}, // RadioRacers hitfeed
+		{"EMENU", 5}, // RadioRacers "end" input prompt
 
 #ifdef HWRENDER
 		{"SHADERS", 7},
